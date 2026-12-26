@@ -9,52 +9,40 @@ The Income & Expense Tracker helps users track their income, expenses, balance, 
 ## ✨ Features
 
 - **Dashboard:** Displays total income, total expenses, and current balance.
-- **Add Transactions:** Add income and expense details with description, amount, category, and date.
+- **Add Transactions:** Add income and expense details.
 - **Edit & Delete:** Update or remove existing transactions.
-- **Search Transactions:** Search transactions by description or category.
+- **Search Transactions:** Search by description or category.
 - **Filters:** Filter transactions by type and month.
-- **Monthly Analytics:** Visualize monthly income and expenses using charts.
-- **Category-wise Expense Chart:** View expenses based on categories.
+- **Monthly Analytics:** Visualize monthly income and expenses.
+- **Category-wise Expense Chart:** View expenses by category.
 - **Savings Goal Tracker:** Set a savings target and monitor progress.
 - **Smart Spending Insights:** Identify spending patterns and receive saving suggestions.
-- **Local Storage:** Automatically saves transaction and savings goal data in the browser.
+- **Local Storage:** Automatically saves data in the browser.
 
 ## 🛠️ Technologies Used
 
-- HTML5 – Structure of the application
-- CSS3 – Styling and responsive design
-- JavaScript – Functionality and calculations
-- Local Storage – Data persistence
-- Canvas API – Financial charts
+- HTML5
+- CSS3
+- JavaScript
+- Local Storage
+- Canvas API
 
-## 📂 Project Structure
+## 🚀 How to Run
 
-```text
-Income-Expense-Tracker/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-```
-
-## 🚀 How to Run the Project
-
-1. Clone or download this repository.
+1. Download or clone this repository.
 2. Open the project folder in Visual Studio Code.
-3. Open `index.html` using Live Server.
+3. Open `index.html` using Live Server or an integrated browser.
 4. Start adding your income and expense transactions.
 
 ## 🎯 Project Objective
 
-The main objective of this project is to help users manage their daily finances, understand spending habits, and develop better saving practices through a simple and user-friendly interface.
+To help users manage daily finances, understand spending habits, and develop better saving practices through a simple and user-friendly interface.
 
 ## 👩‍💻 Developed By
 
-**Kakumuri Mounika**
+**[Your Name]**
 
-B.Tech – Computer Science and Engineering  
-Specialization: Artificial Intelligence and Machine Learning
+B.Tech – Computer Science and Engineering
 
 ## 📄 License
 
