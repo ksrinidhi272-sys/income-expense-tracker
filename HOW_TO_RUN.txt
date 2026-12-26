@@ -1,0 +1,16 @@
+HOW TO RUN
+
+Needed: VS Code, a web browser, and the Live Server extension (by Ritwick Dey).
+No Node.js or npm needed.
+
+1. Extract this zip.
+2. VS Code: File > Open Folder > select the folder containing index.html.
+3. Install Live Server from Extensions (Ctrl+Shift+X).
+4. Right-click index.html > Open with Live Server.
+
+SAMPLE DATA (use today's date)
+Monthly salary | 30000 | Income  | Salary
+Groceries      |  4000 | Expense | Food
+Bus pass       |  1200 | Expense | Travel
+Expected: Income 30,000  Expense 5,200  Balance 24,800
+Savings goal: Laptop, target 50000, saved 10000 = 20%
